@@ -99,7 +99,7 @@ header {
 
 .hero p {
 	font-size: 1.5rem;
-	margin-right: 10%;
+	justify-content: center;
 	border-block: 2rem;
 	margin-bottom: 2rem;
 	color: var(--light-text);
@@ -305,6 +305,7 @@ footer {
 		display: none;
 	}
 }
+
 
 
 
